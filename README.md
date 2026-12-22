@@ -88,6 +88,22 @@ Pushing a tag that starts with `v` runs the workflow in
 attests where it came from and publishes it, with a `SHA256SUMS` file, as a
 GitHub release.
 
+## Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by
+[SignPath Foundation](https://signpath.org).
+
+- **Status:** releases are not signed yet. Signing starts when SignPath
+  Foundation accepts this project.
+- **Build:** signed files are only built from the source in this repository,
+  by the GitHub Actions workflow in `.github/workflows/release.yml`, on
+  GitHub-hosted runners.
+- **Roles:** the maintainer, [stevendejongnl](https://github.com/stevendejongnl),
+  is author, reviewer and approver. Every signing request is approved by hand.
+  Changes from other people are reviewed before they are merged.
+- **Privacy:** this program does not send any information to other networked
+  systems. It makes no network connections.
+
 ## License
 
 AGPL-3.0-only. See [LICENSE](LICENSE).
